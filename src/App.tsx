@@ -283,7 +283,10 @@ export default function App() {
         </main>
 
         <footer className="px-2 py-6 text-center text-[13px] text-muted">
-          {DISCLAIMER} Results are estimates, not guarantees.
+          {DISCLAIMER} Results are estimates, not guarantees.{' '}
+          <a href="https://danielsullivanportfolio.com/privacy" className="underline underline-offset-2">
+            Privacy &amp; Tracking Choices
+          </a>
         </footer>
       </div>
 
